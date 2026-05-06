@@ -27,13 +27,16 @@ The fastest way to start is using **Google Colab**. You don't need to install an
 
 ### 1. Open in Google Colab (Recommended)
 You can open the daily notebooks directly in your browser:
-- [**Day 1: The Alphabet**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day1/Day1_Alphabet_and_Words.ipynb)
-- [**Day 2: Sentences**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day2/Day2_Sentences_and_Paragraphs.ipynb)
-- [**Day 3: Organizing Thoughts**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day3/Day3_Organizing_Thoughts.ipynb)
-- [**Day 4: Writing Chapters**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day4/Day4_Writing_Chapters_OOP.ipynb)
-- [**Day 5: Advanced Vocabulary**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day5/Day5_Advanced_Vocabulary.ipynb)
-- [**Day 6: Real Conversations**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day6/Day6_Real_Conversations.ipynb)
-- [**Day 7: Becoming Fluent**](https://colab.research.google.com/github/heyronith/pythonese/blob/main/day7/Day7_Becoming_Fluent.ipynb)
+| Day | Theme | What You're Learning to Do |
+|-----|-------|----------------------------|
+| 1 | **The Alphabet & Words** | Syntax, variables, types, operators |
+| 2 | **Sentences & Paragraphs** | Control flow, functions, scope |
+| 3 | **Organizing Thoughts** | Data structures — lists, dicts, sets, tuples |
+| 4 | **Writing Chapters** | OOP — classes, objects, methods, inheritance |
+| 5 | **Advanced Vocabulary** | Comprehensions, decorators, generators, context managers |
+| 6 | **Real Conversations** | File I/O, exceptions, modules, APIs, testing |
+| 7 | **Becoming Fluent** | A complete project + debugging + code review + next steps |
+
 
 > [!TIP]
 > To run the entire repository in Colab at once, open a new notebook and run:

@@ -9,6 +9,7 @@
 
 | Day | Theme | What You're Learning to Do |
 |-----|-------|----------------------------|
+| 0 | **Before You Speak** | Symbols, brackets, `#`, quotes, types, keywords |
 | 1 | **The Alphabet & Words** | Syntax, variables, types, operators |
 | 2 | **Sentences & Paragraphs** | Control flow, functions, scope |
 | 3 | **Organizing Thoughts** | Data structures — lists, dicts, sets, tuples |
